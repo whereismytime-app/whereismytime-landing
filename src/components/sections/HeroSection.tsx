@@ -1,0 +1,31 @@
+import Link from 'next/link';
+
+export default function HeroSection() {
+  return (
+    <section className="relative py-20 md:py-32 text-center text-white overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center" 
+        style={{
+          backgroundImage: `linear-gradient(to top, rgba(17, 23, 20, 1) 0%, rgba(17, 23, 20, 0.7) 50%, rgba(17, 23, 20, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3-IKX4ELwS6hUpok-M-GlttyuECuZjG5uRdcOUI9RRD9QvzS9_SNA21MQNWn8d9jVQQr20ioefvcdmJE6yvk3wtJXsCTZFijxEtyGEF_usbhFiI0JnOxhv72m3_efF_xKqWxgc95JajWNvxoivS4TF04Mwkml1Tpydkmx0PmpIQ_d8A-dvigpK_MGUHwFg8n6u2hMaFqRaQMzp1QvxQ7qtNXfWUztPYvDANrUSGBGpWszD7oOpC5A46YbIx_Lj2Xv08vniUf9aO6D")`
+        }}
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-[var(--background-color)] to-transparent" />
+      
+      <div className="container mx-auto px-6 relative">
+        <h1 className="text-4xl md:text-6xl font-bold !leading-tight mb-4">
+          Effortless <span className="bg-gradient-to-r from-[var(--primary-color)] to-[var(--warm-orange)] bg-clip-text text-transparent">Time Tracking</span>, <br /> Straight from Your Calendar
+        </h1>
+        
+        <p className="text-lg md:text-xl text-[var(--text-secondary)] max-w-3xl mx-auto mb-8">
+          Where is My Time automatically logs time from your Google Calendar events. Stop switching between apps and focus on what truly matters.
+        </p>
+        
+        <div className="flex justify-center items-center gap-4">
+          <Link href="#" className="btn-primary text-lg">
+            Start Tracking for Free
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
