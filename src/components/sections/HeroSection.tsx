@@ -21,10 +21,59 @@ export default function HeroSection() {
           Where is My Time automatically logs time from your Google Calendar events. Stop switching between apps and focus on what truly matters.
         </p>
         
+        <div className="max-w-2xl mx-auto mb-8">
+          <div className="bg-black/20 backdrop-blur-sm border border-white/10 rounded-xl p-6 shadow-2xl">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-center sm:text-left">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-green-400/20 to-green-600/20 border border-green-400/30 flex items-center justify-center">
+                  <span className="text-green-400 text-xl">🔒</span>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-green-400">Privacy-First</p>
+                  <p className="text-xs text-gray-300">Data stays on your device</p>
+                </div>
+              </div>
+              
+              <div className="hidden sm:block w-px h-12 bg-white/20"></div>
+              
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400/20 to-blue-600/20 border border-blue-400/30 flex items-center justify-center">
+                  <span className="text-blue-400 text-xl">🌟</span>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-blue-400">Open Source</p>
+                  <p className="text-xs text-gray-300">
+                    <a 
+                      href="https://github.com/whereismytime-app" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:text-white transition-colors"
+                    >
+                      Verify on GitHub
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
         <div className="flex flex-col items-center gap-6">
-          <Link href="#" className="btn-primary text-lg">
-            Start Tracking for Free
-          </Link>
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            <Link href="#" className="btn-primary text-lg">
+              Start Tracking for Free
+            </Link>
+            
+            <a 
+              href="https://github.com/whereismytime-app" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-gray-800/50 hover:bg-gray-700/50 text-white px-4 py-2 rounded-lg font-semibold transition-colors border border-gray-600"
+            >
+              <span className="material-symbols-outlined text-sm">star</span>
+              Star on GitHub
+            </a>
+          </div>
           
           <div className="text-center">
             <p className="text-sm text-[var(--text-secondary)] mb-4">

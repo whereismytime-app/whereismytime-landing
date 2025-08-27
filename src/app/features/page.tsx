@@ -1,7 +1,13 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function FeaturesPage() {
   const features = [
+    {
+      icon: 'shield',
+      title: 'Privacy-First & Open Source',
+      description: 'Your calendar data never leaves your device or Google account. Our code is fully open source on GitHub - verify our privacy practices yourself.'
+    },
     {
       icon: 'calendar_month',
       title: 'Google Calendar Integration',
@@ -51,11 +57,89 @@ export default function FeaturesPage() {
             Seamless <span className="bg-gradient-to-r from-[var(--primary-color)] to-[var(--warm-orange)] bg-clip-text text-transparent">Time Tracking</span> with Google Calendar Integration
           </h1>
           <p className="mt-4 text-lg font-normal text-[var(--text-secondary)]">
-            Effortlessly track your time directly within your Google Calendar. Visualize your day, categorize activities, and generate insightful reports to optimize your productivity.
+            Effortlessly track your time directly within your Google Calendar. <strong className="text-green-400">Your data stays private - on your device and in your Google account only.</strong> <strong className="text-blue-400">Fully open source on GitHub for complete transparency.</strong> Visualize your day, categorize activities, and generate insightful reports to optimize your productivity.
           </p>
           <Link href="#" className="btn-primary mt-8 inline-block text-center py-3 px-6">
             Get Started for Free
           </Link>
+        </div>
+      </section>
+
+      {/* Privacy & Open Source Highlight Section */}
+      <section className="mb-20">
+        <div className="mx-auto max-w-4xl">
+          <div className="rounded-2xl bg-gradient-to-r from-green-500/10 to-blue-500/10 border border-green-500/20 p-8 text-center">
+            <div className="flex justify-center gap-4 mb-4">
+              <div className="bg-green-500/20 p-3 rounded-full">
+                <span className="material-symbols-outlined text-3xl text-green-400">security</span>
+              </div>
+              <div className="bg-blue-500/20 p-3 rounded-full">
+                <span className="material-symbols-outlined text-3xl text-blue-400">code</span>
+              </div>
+            </div>
+            <h2 className="text-3xl font-bold text-white mb-4">
+              Privacy-First & Open Source Transparency
+            </h2>
+            <p className="text-lg text-[var(--text-secondary)] mb-6">
+              Unlike other time tracking apps that store your sensitive calendar data on remote servers, Where is My Time operates with a <strong className="text-green-400">privacy-first approach</strong> and <strong className="text-blue-400">complete open source transparency</strong>. Your calendar information never leaves your device or Google account, and you can verify this yourself by reviewing our code.
+            </p>
+            <div className="grid md:grid-cols-2 gap-8 mb-6">
+              <div className="text-center">
+                <h3 className="text-xl font-bold text-green-400 mb-3">🔒 Privacy Protection</h3>
+                <div className="grid grid-cols-3 gap-4">
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-green-400 mb-1">smartphone</span>
+                    <p className="text-xs text-green-300 font-semibold">Stays on Device</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-green-400 mb-1">cloud_off</span>
+                    <p className="text-xs text-green-300 font-semibold">No Server Storage</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-green-400 mb-1">lock</span>
+                    <p className="text-xs text-green-300 font-semibold">Zero Risk</p>
+                  </div>
+                </div>
+              </div>
+              <div className="text-center">
+                <h3 className="text-xl font-bold text-blue-400 mb-3">🌟 Open Source</h3>
+                <div className="grid grid-cols-3 gap-4">
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-blue-400 mb-1">visibility</span>
+                    <p className="text-xs text-blue-300 font-semibold">Transparent Code</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-blue-400 mb-1">verified</span>
+                    <p className="text-xs text-blue-300 font-semibold">Verifiable</p>
+                  </div>
+                  <div className="flex flex-col items-center">
+                    <span className="material-symbols-outlined text-xl text-blue-400 mb-1">group</span>
+                    <p className="text-xs text-blue-300 font-semibold">Community</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <a 
+                href="https://github.com/whereismytime-app" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-gray-800 hover:bg-gray-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors"
+              >
+                <span className="material-symbols-outlined">code</span>
+                View Source Code
+              </a>
+              <div className="flex items-center gap-2">
+                <Image 
+                  src="https://img.shields.io/github/stars/whereismytime-app?style=social&logo=github" 
+                  alt="GitHub Stars" 
+                  width={120}
+                  height={24}
+                  className="h-6"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -70,14 +154,24 @@ export default function FeaturesPage() {
           </p>
         </div>
         
-        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {features.map((feature, index) => (
             <div 
               key={index}
-              className="flex flex-col gap-4 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg-color)] p-6 card-hover"
+              className={`flex flex-col gap-4 rounded-xl border p-6 card-hover ${
+                index === 0 ? 'border-green-500/30 bg-green-500/5' : 'border-[var(--border-color)] bg-[var(--card-bg-color)]'
+              }`}
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-br from-[var(--primary-color)]/20 to-[var(--warm-orange)]/20 border border-[var(--primary-color)]/30">
-                <span className="material-symbols-outlined bg-gradient-to-r from-[var(--primary-color)] to-[var(--warm-orange)] bg-clip-text text-transparent">
+              <div className={`flex h-12 w-12 items-center justify-center rounded-lg border ${
+                index === 0 
+                  ? 'bg-gradient-to-br from-green-500/20 to-green-600/20 border-green-500/30' 
+                  : 'bg-gradient-to-br from-[var(--primary-color)]/20 to-[var(--warm-orange)]/20 border-[var(--primary-color)]/30'
+              }`}>
+                <span className={`material-symbols-outlined ${
+                  index === 0 
+                    ? 'text-green-400' 
+                    : 'bg-gradient-to-r from-[var(--primary-color)] to-[var(--warm-orange)] bg-clip-text text-transparent'
+                }`}>
                   {feature.icon}
                 </span>
               </div>

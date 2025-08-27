@@ -25,6 +25,15 @@ export default function Header() {
           <Link href="/features" className="nav-link">Features</Link>
           <Link href="/plans" className="nav-link">Pricing</Link>
           <Link href="/faq" className="nav-link">Help</Link>
+          <a 
+            href="https://github.com/whereismytime-app" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="nav-link flex items-center gap-1"
+          >
+            <span className="material-symbols-outlined text-sm">code</span>
+            GitHub
+          </a>
         </nav>
         
         <Link href="#" className="btn-primary hidden md:block">
@@ -48,6 +57,15 @@ export default function Header() {
             <Link href="/features" className="nav-link">Features</Link>
             <Link href="/plans" className="nav-link">Pricing</Link>
             <Link href="/faq" className="nav-link">Help</Link>
+            <a 
+              href="https://github.com/whereismytime-app" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="nav-link flex items-center gap-1"
+            >
+              <span className="material-symbols-outlined text-sm">code</span>
+              GitHub
+            </a>
             <Link href="#" className="btn-primary text-center mt-4">
               Get Started Free
             </Link>

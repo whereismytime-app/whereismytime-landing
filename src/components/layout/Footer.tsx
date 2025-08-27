@@ -21,12 +21,21 @@ export default function Footer() {
             <Link href="/privacy-policy" className="nav-link text-base">
               Privacy Policy
             </Link>
-            <Link href="#" className="nav-link text-base">
+            <Link href="/terms-of-service" className="nav-link text-base">
               Terms of Service
             </Link>
             <Link href="/contact-us" className="nav-link text-base">
               Contact
             </Link>
+            <a 
+              href="https://github.com/whereismytime-app" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="nav-link text-base flex items-center gap-1"
+            >
+              <span className="material-symbols-outlined text-sm">code</span>
+              Open Source
+            </a>
           </div>
           
           <p className="text-sm text-[var(--text-secondary)] text-center">
