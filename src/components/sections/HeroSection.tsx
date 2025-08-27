@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import AppStoreButtons from '@/components/ui/AppStoreButtons';
 
 export default function HeroSection() {
   return (
@@ -20,10 +21,20 @@ export default function HeroSection() {
           Where is My Time automatically logs time from your Google Calendar events. Stop switching between apps and focus on what truly matters.
         </p>
         
-        <div className="flex justify-center items-center gap-4">
+        <div className="flex flex-col items-center gap-6">
           <Link href="#" className="btn-primary text-lg">
             Start Tracking for Free
           </Link>
+          
+          <div className="text-center">
+            <p className="text-sm text-[var(--text-secondary)] mb-4">
+              Or download our mobile app:
+            </p>
+            <AppStoreButtons 
+              googlePlayUrl="https://play.google.com/store/apps/details?id=com.whereismytime.app"
+              appStoreUrl="https://apps.apple.com/app/whereismytime/id123456789"
+            />
+          </div>
         </div>
       </div>
     </section>
